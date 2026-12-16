@@ -19,7 +19,7 @@
 		"test": "bun lint"
 	},
 	"dependencies": {
-		"@biomejs/biome": "2.6.10",
+		"@biomejs/biome": "2.6.11",
 		"lefthook": "2.3.2"
 	}
 }
